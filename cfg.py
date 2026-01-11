@@ -5,7 +5,7 @@ from autoagents.system.tools import SearchEngineType, WebBrowserEngineType
 # Core LLM settings
 # Support both OPENAI_API_KEY and legacy LLM_API_KEY
 LLM_API_KEY = os.getenv("OPENAI_API_KEY") or os.getenv("LLM_API_KEY", "")
-LLM_MODEL = os.getenv("OPENAI_API_MODEL", "gpt-4o")
+LLM_MODEL = os.getenv("OPENAI_API_MODEL", "gpt-5")
 
 # OpenAI/Azure-style settings
 OPENAI_API_BASE = os.getenv("OPENAI_API_BASE", "")

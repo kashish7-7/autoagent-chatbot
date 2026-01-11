@@ -2,6 +2,8 @@
 # -*- coding: utf-8 -*-
 from autoagents.roles import Manager
 from autoagents.explorer import Explorer
+from dotenv import load_dotenv
+load_dotenv()
 
 
 async def startup(idea: str, investment: float = 3.0, n_round: int = 10, task_id=None, 

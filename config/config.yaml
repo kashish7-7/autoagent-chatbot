@@ -1,0 +1,30 @@
+# Ollama Configuration
+OPENAI_API_BASE: "http://localhost:11434/v1"
+OPENAI_API_KEY: "ollama"
+OPENAI_API_MODEL: "mistral"
+LLM_MODEL: "mistral"
+
+# Other settings
+MAX_TOKENS: 2048
+TEMPERATURE: 0.7
+TOP_P: 0.95
+RPM: 10
+MAX_BUDGET: 100.0
+
+# Search settings (optional)
+SEARCH_ENGINE: "serpapi"
+WEB_BROWSER_ENGINE: "playwright"
+
+# Memory settings
+LONG_TERM_MEMORY: false
+```
+
+**Or** if you prefer using environment variables in `.env`:
+```
+OPENAI_API_BASE=http://localhost:11434/v1
+OPENAI_API_KEY=ollama
+OPENAI_API_MODEL=mistral
+LLM_MODEL=mistral
+MAX_TOKENS=2048
+TEMPERATURE=0.7
+RPM=10
